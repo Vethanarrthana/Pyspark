@@ -1,0 +1,21 @@
+employee_id,employee_name,department,salary,city
+E101,Arun Kumar,IT,65000,Chennai
+E102,Divya Raj,IT,72000,Coimbatore
+E103,Karthik Selvam,IT,58000,Bengaluru
+E104,Meena Sundar,IT,80000,Chennai
+E105,Naveen Babu,IT,55000,Madurai
+E106,Priya Nair,HR,40000,Coimbatore
+E107,Suresh Mani,HR,45000,Salem
+E108,Lakshmi Devi,HR,42000,Chennai
+E109,Ramesh Pillai,HR,50000,Madurai
+E110,Anitha Ravi,HR,38000,Coimbatore
+E111,Vignesh Kannan,Finance,60000,Bengaluru
+E112,Sneha Iyer,Finance,55000,Chennai
+E113,Gopal Krishnan,Finance,70000,Coimbatore
+E114,Kavya Menon,Finance,52000,Salem
+E115,Rajesh Varma,Finance,63000,Chennai
+E116,Harini Prakash,Sales,35000,Madurai
+E117,Manoj Kumar,Sales,48000,Coimbatore
+E118,Deepa Rani,Sales,42000,Salem
+E119,Prakash Raj,Sales,52000,Bengaluru
+E120,Nisha Thomas,Sales,45000,Chennai

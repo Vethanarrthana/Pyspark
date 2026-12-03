@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price
+P101,Wireless Mouse,Electronics,500
+P102,Keyboard,Electronics,1000
+P103,USB Cable,Electronics,200
+P104,Notebook,Stationery,100
+P105,Pen Pack,Stationery,50
+P106,Water Bottle,Home,300
+P107,Backpack,Fashion,1500
+P108,Headphones,Electronics,2000
+P109,Desk Lamp,Home,800
+P110,Yoga Mat,Fitness,700
